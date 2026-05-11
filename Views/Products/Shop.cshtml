@@ -1,0 +1,41 @@
+﻿@model IEnumerable<Product>
+
+<section class="py-5 mt-5">
+    <div class="container text-center">
+        <h1 class="display-2">Cửa hàng</h1>
+        <p>Khám phá bộ sưu tập cà phê của chúng tôi</p>
+        <partial name="_Product" model="Model" />
+    </div>
+</section>
+
+@* Thêm TagHelper để dùng được asp-controller và asp-action *@
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+@{
+    ViewData["Title"] = "Shop Coffee";
+}
+
+<h1>Shop Coffee</h1>
+
+<div class="container" style="display: flex; flex-wrap: wrap; gap: 20px;">
+    @foreach (var item in Model)
+    {
+        <div class="single-product" style="border: 1px solid #ddd; padding: 15px; border-radius: 8px; width: 250px;">
+            
+            <img width="100%" src="@item.ImageUrl" alt="@item.Name" style="border-radius: 5px;" />
+
+            @* Link sang trang chi tiết sản phẩm *@
+            <a asp-controller="Products" asp-action="Detail" asp-route-id="@item.Id">
+                <h3 style="color: #4b2c20;">@item.Name</h3>
+            </a>
+
+            <p style="font-size: 0.9em; color: #666;">@item.Detail</p>
+
+            <h5 style="color: #e44d26;">@item.Price.ToString("C")</h5>
+            
+            <button class="btn btn-primary" style="background-color: #4b2c20; color: white; border: none; padding: 5px 10px; cursor: pointer;">
+                Add to Cart
+            </button>
+        </div>
+    }
+</div>

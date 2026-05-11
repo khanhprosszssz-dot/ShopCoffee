@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\coffeeshopdb.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:coffeeshopdb.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\views\\products\\shop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:views\\products\\shop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\views\\shared\\_product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:views\\shared\\_product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\models\\services\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:models\\services\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\models\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:models\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\data\\coffeeshopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:data\\coffeeshopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|c:\\users\\itd\\downloads\\s1-s2-project-main\\s1-s2-project-main\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{89211669-A013-DB4E-9FFD-8A191BA34060}|CoffeeShop.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Product.cshtml",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Shared\\_Product.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Product.cshtml",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Shared\\_Product.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Product.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T02:40:55.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Home\\Index.cshtml*",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T02:30:10.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Shop.cshtml",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Products\\Shop.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Shop.cshtml",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Products\\Shop.cshtml",
+              "RelativeToolTip": "Views\\Products\\Shop.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T01:24:55.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T01:57:02.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T01:22:11.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T01:22:46.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CoffeeShopDB.sql",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\CoffeeShopDB.sql",
+              "RelativeDocumentMoniker": "CoffeeShopDB.sql",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\CoffeeShopDB.sql",
+              "RelativeToolTip": "CoffeeShopDB.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-11T02:20:32.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T01:03:40.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T01:23:00.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T01:23:25.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T02:30:12.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T02:30:46.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Models\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Models\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Models\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T01:27:32.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CoffeeShopDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Data\\CoffeeShopDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\CoffeeShopDbContext.cs",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Data\\CoffeeShopDbContext.cs",
+              "RelativeToolTip": "Data\\CoffeeShopDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T01:31:50.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T01:21:20.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Models\\Services\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Models\\Services\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Models\\Services\\ProductRepository.cs",
+              "RelativeToolTip": "Models\\Services\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T01:34:14.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T02:06:44.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T01:26:36.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\ITD\\Downloads\\S1-S2-Project-main\\S1-S2-Project-main\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-11T01:32:16.446Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+﻿@model IEnumerable<Product>
+
+<section class="header18" style="padding: 10rem 0; background: url('[https://images.unsplash.com/photo-1495474472287-4d71bcdd2085](https://images.unsplash.com/photo-1495474472287-4d71bcdd2085)') center/cover;">
+    <div class="container text-center text-black">
+        <h1 class="display-1"><strong>The Daily Grind</strong></h1>
+        <p>Cà phê nguyên chất cho ngày mới năng động</p>
+        <a class="btn btn-primary" asp-controller="Products" asp-action="Shop">Mua ngay</a>
+    </div>
+</section>
+
+<section class="content2 py-5">
+    <div class="container text-center">
+        <h2 class="mb-4">Sản phẩm nổi bật</h2>
+        <partial name="_Product" model="Model" />
+    </div>
+</section>
